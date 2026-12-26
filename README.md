@@ -1,3 +1,16 @@
+# Laravel 7 · Authentication starter
+
+**PHP 7 · Laravel 7 · 2020**
+
+An early Laravel project with a welcome page, authentication routes and a signed-in home page. The public routes provide a starting point for understanding the framework setup.
+
+- [Web routes](routes/web.php) register the landing page, authentication endpoints and home controller.
+- [API routes](routes/api.php) expose the current user behind authentication middleware.
+- [Composer configuration](composer.json) records the PHP and framework requirements.
+
+<details>
+<summary>Original Laravel framework documentation and license</summary>
+
 <p align="center"><img src="https://res.cloudinary.com/dtfbvvkyp/image/upload/v1566331377/laravel-logolockup-cmyk-red.svg" width="400"></p>
 
 <p align="center">
@@ -59,3 +72,6 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+</details>
